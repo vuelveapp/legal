@@ -25,6 +25,7 @@
     padding: 14px 18px; margin: 18px 0;
   }
   ul { padding-left: 20px; }
+  ol { padding-left: 22px; }
   li { margin: 7px 0; }
   a { color: #2563eb; }
   code { background: #f0f0f2; padding: 1px 5px; border-radius: 5px; font-size: 0.9em; }
@@ -45,7 +46,7 @@
 
   <header class="top">
     <h1>Política de Privacidad de Vuelve</h1>
-    <div class="muted">Última actualización: 25 de julio de 2026 · Aplicación: <code>com.rivas.vuelve</code></div>
+    <div class="muted">Última actualización: 30 de agosto de 2026 · Aplicación: <code>com.rivas.vuelve</code></div>
     <div class="lang-nav">Idioma: <strong>Español</strong> · <a href="#english">English</a> · <a href="./terms.html">Términos y Condiciones</a></div>
   </header>
 
@@ -53,15 +54,16 @@
   <section id="espanol">
 
     <p>Vuelve («la aplicación», «nosotros») es una aplicación de bienestar digital que te ayuda a
-    bloquear aplicaciones y sitios web que te distraen, crear horarios y límites de tiempo, y
-    mantener la concentración. Esta Política de Privacidad explica qué información utiliza la
-    aplicación y con qué finalidad. Al usar Vuelve, aceptas las prácticas descritas aquí.</p>
+    bloquear aplicaciones y sitios web que te distraen, crear horarios y límites de tiempo, construir
+    hábitos y mantener la concentración. Esta Política de Privacidad explica qué información utiliza la
+    aplicación, con qué finalidad, <strong>cuánto tiempo se conserva</strong> y <strong>cómo puedes
+    eliminarla</strong>. Al usar Vuelve, aceptas las prácticas descritas aquí.</p>
 
     <div class="callout">
       <strong>Principio fundamental: todo se queda en tu dispositivo.</strong><br>
       Vuelve <strong>no tiene servidores propios</strong>. No creamos cuentas, no recopilamos datos
       personales, no los transmitimos ni los vendemos. Toda la información que gestiona la app
-      (tus bloqueos, horarios, estadísticas de uso y ajustes) se almacena <strong>exclusivamente en
+      (tus bloqueos, horarios, hábitos, estadísticas de uso y ajustes) se almacena <strong>exclusivamente en
       tu dispositivo</strong> y nunca sale de él. Ni el desarrollador ni terceros tienen acceso a ella.
     </div>
 
@@ -75,7 +77,8 @@
       <li><strong>Aplicación en primer plano y uso de apps (Servicio de Accesibilidad y Acceso de Uso):</strong>
       para detectar cuándo abres una app bloqueada y mostrarte la pantalla de bloqueo, y para calcular
       tus estadísticas de tiempo. El Servicio de Accesibilidad solo lee el identificador de la app en
-      primer plano; <strong>no lee, guarda ni transmite el contenido</strong> de tus pantallas.</li>
+      primer plano; <strong>no lee, guarda ni transmite el contenido</strong> de tus pantallas, ni registra
+      pulsaciones de teclas, textos ni contraseñas.</li>
       <li><strong>Acceso a notificaciones:</strong> para silenciar (descartar) las notificaciones de las
       apps que has decidido bloquear durante un bloqueo o sesión de concentración, y así evitar
       tentaciones. La app solo comprueba el nombre del paquete y el tipo de notificación para decidir si
@@ -83,6 +86,11 @@
       respetan siempre las notificaciones de llamadas, mensajes, música, navegación y sistema.</li>
       <li><strong>Mostrar sobre otras apps:</strong> para dibujar la pantalla de bloqueo por encima de la
       app bloqueada.</li>
+      <li><strong>Reconocimiento de actividad física (opcional):</strong> para contar los pasos del día con
+      el sensor del propio teléfono cuando has creado un hábito basado en pasos. El recuento se usa y se
+      guarda solo en tu dispositivo.</li>
+      <li><strong>Health Connect (opcional):</strong> para dar por cumplidos automáticamente tus hábitos de
+      actividad. Se detalla en el apartado 2.</li>
       <li><strong>Administrador de dispositivos (opcional):</strong> función que puedes activar para añadir
       fricción y evitar desinstalar la app de forma impulsiva durante un bloqueo. Vuelve <strong>no</strong>
       borra datos, <strong>no</strong> bloquea el dispositivo ni lo controla de ninguna otra forma; solo
@@ -91,42 +99,127 @@
       horarios y bloqueos se activen a la hora correcta y sigan funcionando tras reiniciar el móvil.</li>
     </ul>
 
-    <h2>2. Almacenamiento de tus datos</h2>
-    <p>Tus datos se guardan localmente mediante las bases de datos del propio dispositivo (Room y
-    DataStore de Android). Si desinstalas Vuelve, <strong>todos tus datos se eliminan</strong> junto con
-    la aplicación. No conservamos ninguna copia en ningún sitio.</p>
+    <h2>2. Datos de salud y actividad física (Health Connect)</h2>
+    <p>La conexión con Health Connect es una función <strong>opcional</strong> de la sección de hábitos y
+    solo se activa si tú concedes el permiso expresamente.</p>
+    <ul>
+      <li><strong>Qué se lee:</strong> exclusivamente el <strong>total de pasos del día en curso</strong> y la
+      <strong>duración de las sesiones de ejercicio del día en curso</strong>. Además, para saber si tu reloj
+      o pulsera realmente registra entrenamientos en este dispositivo, se comprueba si existe alguna sesión
+      de ejercicio en los últimos 14 días. Nada más: <strong>no</strong> se leen frecuencia cardíaca, sueño,
+      peso, nutrición, ciclo menstrual ni ningún otro tipo de registro de salud.</li>
+      <li><strong>Para qué:</strong> únicamente para marcar automáticamente como cumplido el hábito que tú
+      mismo has creado (por ejemplo, «7.000 pasos» o «20 minutos de ejercicio»), sin que tengas que
+      confirmarlo a mano.</li>
+      <li><strong>Cómo se trata y qué se conserva:</strong> la lectura es efímera. La app consulta el total
+      del día, lo compara con tu objetivo y guarda <strong>solo el resultado</strong> (cumplido o no cumplido,
+      y el valor del día) en la base de datos local del dispositivo. <strong>Los registros originales de
+      Health Connect no se conservan</strong> ni se copian a ningún otro lugar.</li>
+      <li><strong>Nunca:</strong> los datos de salud y forma física <strong>no</strong> se utilizan para
+      publicidad ni marketing, <strong>no</strong> se venden, <strong>no</strong> se comparten ni transfieren
+      a terceros, <strong>no</strong> se emplean para ninguna finalidad ajena al hábito que has configurado y
+      <strong>no</strong> se transmiten fuera de tu dispositivo.</li>
+      <li><strong>Cómo revocarlo:</strong> puedes retirar el permiso cuando quieras desde la app Health
+      Connect (<em>Ajustes de Android &gt; Seguridad y privacidad &gt; Más ajustes de privacidad &gt; Health
+      Connect &gt; Permisos de aplicaciones</em>) o desde los ajustes de Vuelve. La lectura se detiene de
+      inmediato y el hábito pasa a confirmación manual.</li>
+      <li><strong>Si no lo activas</strong>, la sección de hábitos funciona igual con el podómetro del
+      teléfono o confirmando a mano. Ninguna función esencial depende de este permiso.</li>
+    </ul>
 
-    <h2>3. Compras dentro de la aplicación</h2>
+    <h2>3. Almacenamiento y conservación de tus datos (retención)</h2>
+    <p>Tus datos se guardan localmente mediante las bases de datos del propio dispositivo (Room y
+    DataStore de Android), en el almacenamiento privado de la aplicación, al que solo puede acceder Vuelve.</p>
+    <ul>
+      <li><strong>No conservamos ningún dato en servidores propios, porque no tenemos servidores.</strong> No
+      existen copias en la nube ni cuentas de usuario.</li>
+      <li><strong>Lo que se procesa en tiempo real no se almacena:</strong> la app en primer plano, las
+      notificaciones entrantes y las lecturas de Health Connect se evalúan en memoria y se descartan de
+      inmediato. En el caso de la actividad física, lo único que persiste es el resultado del día (apartado 2).</li>
+      <li><strong>Lo que sí se guarda</strong> —bloqueos, horarios, plantillas, hábitos, rachas, estadísticas
+      de uso y preferencias— <strong>se conserva mientras tengas la aplicación instalada, o hasta que tú lo
+      elimines</strong>. No se aplica una caducidad automática porque la finalidad de esos datos (tus rutinas
+      y tu historial de progreso) dura lo que tú quieras: la conservación está siempre bajo tu control y
+      puedes ponerle fin en cualquier momento, tal y como se explica en el apartado 4.</li>
+      <li><strong>Al desinstalar Vuelve, Android elimina de forma permanente todos esos datos</strong> del
+      dispositivo. No queda ninguna copia en nuestro poder, porque nunca la tuvimos.</li>
+      <li><strong>Copias de seguridad e informes de diagnóstico:</strong> la app puede generar, <em>solo si tú
+      lo pides</em>, un archivo de copia de seguridad de tu configuración o un informe técnico de diagnóstico
+      (modelo de dispositivo, versión de Android, permisos concedidos y estado de los servicios). Ninguno de
+      los dos se envía automáticamente: se abre el selector de Android y tú decides si los compartes y con
+      quién. Quedan bajo tu control exclusivo y nosotros no los conservamos.</li>
+      <li><strong>Compras:</strong> los datos de tu compra o suscripción los conserva <strong>Google Play</strong>
+      conforme a sus propias políticas y plazos de retención. Nosotros no guardamos ninguna copia.</li>
+    </ul>
+
+    <h2>4. Eliminación de tus datos</h2>
+    <p>Como toda la información está en tu dispositivo, puedes eliminarla tú mismo en cualquier momento, de
+    forma inmediata y sin necesidad de solicitárnosla:</p>
+    <ol>
+      <li><strong>Borrar elementos concretos:</strong> cada bloqueo, hábito, plantilla o registro puede
+      eliminarse desde la propia pantalla de la app en la que aparece.</li>
+      <li><strong>Borrar todos los datos de una vez:</strong> <em>Ajustes del sistema &gt; Aplicaciones &gt;
+      Vuelve &gt; Almacenamiento &gt; Borrar datos</em> (o «Borrar almacenamiento»). Esto elimina de forma
+      permanente e irreversible la base de datos completa y todas tus preferencias.</li>
+      <li><strong>Desinstalar la aplicación:</strong> Android elimina automáticamente todos sus datos del
+      dispositivo.</li>
+      <li><strong>Datos de salud:</strong> retira el permiso desde Health Connect (apartado 2). Vuelve no
+      conserva registros de salud originales; los que existan pertenecen a Health Connect y puedes borrarlos
+      allí, en <em>Health Connect &gt; Datos y acceso</em>.</li>
+      <li><strong>Compras y suscripciones:</strong> se gestionan desde tu cuenta de Google Play, en
+      <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener">play.google.com/store/account/subscriptions</a>.
+      No tenemos capacidad para modificar ni eliminar esos registros.</li>
+    </ol>
+    <div class="callout">
+      <strong>Cómo solicitar la eliminación de datos.</strong><br>
+      Si prefieres solicitar formalmente la eliminación de tus datos, o tienes dudas sobre cómo hacerlo,
+      escríbenos a <a href="mailto:rivascorreocontacto@gmail.com">rivascorreocontacto@gmail.com</a> con el
+      asunto «Solicitud de eliminación de datos». Responderemos en un plazo máximo de <strong>30 días</strong>.
+      Ten en cuenta que, al no disponer de servidores ni de cuentas de usuario, <strong>no obra en nuestro
+      poder ningún dato personal tuyo que podamos borrar</strong>; en ese caso nuestra respuesta consistirá en
+      confirmártelo y guiarte en los pasos anteriores para eliminarlos en tu dispositivo.
+    </div>
+
+    <h2>5. Compras dentro de la aplicación</h2>
     <p>Vuelve ofrece funciones premium mediante una compra/suscripción gestionada por
     <strong>Google Play Billing</strong>. Los pagos los procesa Google; nosotros <strong>no recibimos ni
     almacenamos</strong> los datos de tu tarjeta ni tu información de pago. Ese tratamiento se rige por la
     <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidad de
     Google</a>. La app solo guarda localmente si tu compra está activa, para desbloquear las funciones premium.</p>
 
-    <h2>4. Uso de la red (Internet)</h2>
-    <p>Vuelve solicita permiso de Internet únicamente para: (a) procesar las compras a través de Google
-    Play y (b) descargar tipografías a través del proveedor de fuentes de Google. La app <strong>no envía
+    <h2>6. Uso de la red (Internet)</h2>
+    <p>Vuelve solicita permiso de Internet únicamente para: (a) procesar y verificar las compras a través de
+    Google Play y (b) descargar tipografías a través del proveedor de fuentes de Google. La app <strong>no envía
     tus datos personales ni de uso a ningún servidor</strong>.</p>
 
-    <h2>5. Publicidad, analítica y rastreo</h2>
+    <h2>7. Publicidad, analítica y rastreo</h2>
     <p>Vuelve <strong>no contiene anuncios</strong>, <strong>no utiliza servicios de analítica</strong>,
     <strong>no incluye rastreadores de terceros</strong> y <strong>no elabora perfiles</strong> sobre ti.</p>
 
-    <h2>6. Menores</h2>
+    <h2>8. Seguridad</h2>
+    <p>La información se guarda en el almacenamiento privado de la aplicación, protegido por el aislamiento
+    (<em>sandbox</em>) de Android, y no se transmite fuera del dispositivo. Al ejecutarse toda la lógica en
+    local, el riesgo de exposición de datos es mínimo. Si decides exportar una copia de seguridad o compartir
+    un informe de diagnóstico, la protección de ese archivo pasa a depender del destino que tú elijas.</p>
+
+    <h2>9. Menores</h2>
     <p>Vuelve no está dirigida a menores de 13 años y no recopila conscientemente datos personales de
-    menores.</p>
+    menores. La aplicación no solicita datos identificativos a ningún usuario.</p>
 
-    <h2>7. Tus derechos y el borrado de datos</h2>
-    <p>Como no recopilamos ni almacenamos tus datos fuera de tu dispositivo, no existe ninguna cuenta ni
-    dato en servidores que puedas solicitar o que debamos eliminar. Puedes borrar toda la información de la
-    app desinstalándola, o desde <em>Ajustes del sistema &gt; Aplicaciones &gt; Vuelve &gt; Almacenamiento
-    &gt; Borrar datos</em>.</p>
+    <h2>10. Tus derechos</h2>
+    <p>Si resides en la Unión Europea (RGPD), en California (CCPA/CPRA) o en cualquier otra jurisdicción con
+    normativa equivalente, tienes derecho a acceder a tus datos, rectificarlos, suprimirlos, portarlos y
+    oponerte a su tratamiento. Como los datos residen únicamente en tu dispositivo, puedes ejercer esos
+    derechos de forma directa e inmediata: consultarlos y modificarlos dentro de la app, exportarlos en
+    formato JSON (portabilidad) y eliminarlos según el apartado 4. Para cualquier duda o reclamación,
+    escríbenos a <a href="mailto:rivascorreocontacto@gmail.com">rivascorreocontacto@gmail.com</a>.</p>
 
-    <h2>8. Cambios en esta política</h2>
+    <h2>11. Cambios en esta política</h2>
     <p>Podemos actualizar esta Política de Privacidad ocasionalmente. Publicaremos la versión actualizada en
-    esta misma página, indicando una nueva fecha de «última actualización».</p>
+    esta misma página, indicando una nueva fecha de «última actualización». Si el cambio es sustancial, se
+    avisará también dentro de la aplicación.</p>
 
-    <h2>9. Contacto</h2>
+    <h2>12. Contacto</h2>
     <p>Si tienes cualquier duda sobre esta Política de Privacidad, escríbenos a:
     <a href="mailto:rivascorreocontacto@gmail.com">rivascorreocontacto@gmail.com</a></p>
 
@@ -138,17 +231,17 @@
   <section id="english">
     <div class="lang-nav" style="margin-bottom:14px">Language: <a href="#espanol">Español</a> · <strong>English</strong> · <a href="./terms.html">Terms and Conditions</a></div>
     <h1>Vuelve Privacy Policy</h1>
-    <div class="muted">Last updated: 25 July 2026 · Application: <code>com.rivas.vuelve</code></div>
+    <div class="muted">Last updated: 30 August 2026 · Application: <code>com.rivas.vuelve</code></div>
 
     <p style="margin-top:20px">Vuelve ("the app", "we") is a digital wellbeing application that helps you
-    block distracting apps and websites, create schedules and time limits, and stay focused. This Privacy
-    Policy explains what information the app uses and why. By using Vuelve, you agree to the practices
-    described here.</p>
+    block distracting apps and websites, create schedules and time limits, build habits and stay focused.
+    This Privacy Policy explains what information the app uses, why, <strong>how long it is retained</strong>
+    and <strong>how you can delete it</strong>. By using Vuelve, you agree to the practices described here.</p>
 
     <div class="callout">
       <strong>Core principle: everything stays on your device.</strong><br>
       Vuelve <strong>has no servers of its own</strong>. We do not create accounts, and we do not collect,
-      transmit or sell personal data. All information the app handles (your blocks, schedules, usage
+      transmit or sell personal data. All information the app handles (your blocks, schedules, habits, usage
       statistics and settings) is stored <strong>solely on your device</strong> and never leaves it. Neither
       the developer nor any third party has access to it.
     </div>
@@ -163,13 +256,17 @@
       <li><strong>Foreground app and app usage (Accessibility Service and Usage Access):</strong> to detect
       when you open a blocked app and show the block screen, and to compute your time statistics. The
       Accessibility Service only reads the identifier of the foreground app; it <strong>does not read, store
-      or transmit the content</strong> of your screens.</li>
+      or transmit the content</strong> of your screens, and it never logs keystrokes, text or passwords.</li>
       <li><strong>Notification access:</strong> to silence (dismiss) notifications from the apps you chose to
       block during a block or focus session, so they don't tempt you. The app only checks the package name
       and notification type to decide whether to dismiss it; it <strong>does not read the text or
       content</strong>, and does not store or transmit it. Calls, messages, media, navigation and system
       notifications are always preserved.</li>
       <li><strong>Display over other apps:</strong> to draw the block screen on top of the blocked app.</li>
+      <li><strong>Activity recognition (optional):</strong> to count your daily steps with the phone's own
+      sensor when you have created a step-based habit. The count is used and stored only on your device.</li>
+      <li><strong>Health Connect (optional):</strong> to automatically mark your activity habits as completed.
+      See section 2.</li>
       <li><strong>Device Administrator (optional):</strong> a feature you can enable to add friction and
       prevent impulsively uninstalling the app during a block. Vuelve does <strong>not</strong> wipe data,
       lock your device or control it in any other way; it only makes uninstalling harder while a block is
@@ -178,39 +275,125 @@
       start at the right time and keep working after a restart.</li>
     </ul>
 
-    <h2>2. Storage of your data</h2>
-    <p>Your data is stored locally using the device's own databases (Android Room and DataStore). If you
-    uninstall Vuelve, <strong>all your data is deleted</strong> along with the app. We keep no copy anywhere.</p>
+    <h2>2. Health and fitness data (Health Connect)</h2>
+    <p>The Health Connect integration is an <strong>optional</strong> feature of the habits section and is
+    only enabled if you explicitly grant the permission.</p>
+    <ul>
+      <li><strong>What is read:</strong> only <strong>today's total step count</strong> and <strong>today's
+      exercise session duration</strong>. In addition, to determine whether your watch or band actually
+      records workouts on this device, the app checks whether any exercise session exists in the last 14
+      days. Nothing else: heart rate, sleep, weight, nutrition, menstrual cycle and every other health record
+      type are <strong>never</strong> read.</li>
+      <li><strong>Why:</strong> solely to automatically mark as completed the habit you yourself created (for
+      example, "7,000 steps" or "20 minutes of exercise"), so you don't have to confirm it by hand.</li>
+      <li><strong>How it is handled and what is retained:</strong> the read is ephemeral. The app queries
+      today's total, compares it with your goal and stores <strong>only the result</strong> (completed or not,
+      and today's value) in the local database. <strong>The original Health Connect records are not
+      retained</strong> and are not copied anywhere.</li>
+      <li><strong>Never:</strong> health and fitness data is <strong>not</strong> used for advertising or
+      marketing, is <strong>not</strong> sold, is <strong>not</strong> shared or transferred to third parties,
+      is <strong>not</strong> used for any purpose other than the habit you configured, and is
+      <strong>never</strong> transmitted off your device.</li>
+      <li><strong>How to revoke:</strong> you can withdraw the permission at any time from the Health Connect
+      app (<em>Android Settings &gt; Security &amp; privacy &gt; More privacy settings &gt; Health Connect &gt;
+      App permissions</em>) or from Vuelve's own settings. Reading stops immediately and the habit falls back
+      to manual confirmation.</li>
+      <li><strong>If you don't enable it</strong>, the habits section still works with the phone pedometer or
+      with manual confirmation. No essential feature depends on this permission.</li>
+    </ul>
 
-    <h2>3. In-app purchases</h2>
+    <h2>3. Storage and retention of your data</h2>
+    <p>Your data is stored locally using the device's own databases (Android Room and DataStore), in the
+    app's private storage, which only Vuelve can access.</p>
+    <ul>
+      <li><strong>We retain no data on our own servers, because we operate no servers.</strong> There are no
+      cloud copies and no user accounts.</li>
+      <li><strong>What is processed in real time is not stored:</strong> the foreground app, incoming
+      notifications and Health Connect readings are evaluated in memory and discarded immediately. For
+      fitness data, the only thing that persists is the daily result (section 2).</li>
+      <li><strong>What is stored</strong> —blocks, schedules, templates, habits, streaks, usage statistics and
+      preferences— <strong>is retained for as long as the app remains installed, or until you delete it</strong>.
+      No automatic expiry applies, because the purpose of that data (your routines and your progress history)
+      lasts as long as you want it to: retention is always under your control and you can end it at any time,
+      as explained in section 4.</li>
+      <li><strong>Uninstalling Vuelve causes Android to permanently delete all of that data</strong> from the
+      device. No copy remains in our possession, because we never held one.</li>
+      <li><strong>Backups and diagnostic reports:</strong> the app can generate, <em>only if you ask it to</em>,
+      a backup file of your configuration or a technical diagnostic report (device model, Android version,
+      granted permissions and service status). Neither is sent automatically: the Android share sheet opens
+      and you decide whether to share it and with whom. They remain under your exclusive control and we do
+      not retain them.</li>
+      <li><strong>Purchases:</strong> your purchase and subscription data is retained by <strong>Google
+      Play</strong> under its own policies and retention periods. We keep no copy of it.</li>
+    </ul>
+
+    <h2>4. Deletion of your data</h2>
+    <p>Because all information lives on your device, you can delete it yourself at any time, immediately and
+    without having to request it from us:</p>
+    <ol>
+      <li><strong>Delete individual items:</strong> every block, habit, template or record can be deleted from
+      the app screen where it appears.</li>
+      <li><strong>Delete all data at once:</strong> <em>System Settings &gt; Apps &gt; Vuelve &gt; Storage &gt;
+      Clear data</em> (or "Clear storage"). This permanently and irreversibly erases the entire database and
+      all your preferences.</li>
+      <li><strong>Uninstall the app:</strong> Android automatically removes all of its data from the device.</li>
+      <li><strong>Health data:</strong> withdraw the permission in Health Connect (section 2). Vuelve keeps no
+      original health records; any that exist belong to Health Connect and can be deleted there, under
+      <em>Health Connect &gt; Data and access</em>.</li>
+      <li><strong>Purchases and subscriptions:</strong> managed from your Google Play account at
+      <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener">play.google.com/store/account/subscriptions</a>.
+      We cannot modify or delete those records.</li>
+    </ol>
+    <div class="callout">
+      <strong>How to request data deletion.</strong><br>
+      If you would rather submit a formal deletion request, or you have any question about how to do it,
+      write to <a href="mailto:rivascorreocontacto@gmail.com">rivascorreocontacto@gmail.com</a> with the
+      subject "Data deletion request". We will reply within a maximum of <strong>30 days</strong>. Please note
+      that, since we operate no servers and hold no user accounts, <strong>we hold no personal data of yours
+      that we could delete</strong>; in that case our reply will confirm this and guide you through the steps
+      above to erase the data on your device.
+    </div>
+
+    <h2>5. In-app purchases</h2>
     <p>Vuelve offers premium features through a purchase/subscription handled by <strong>Google Play
     Billing</strong>. Payments are processed by Google; we <strong>do not receive or store</strong> your card
     or payment information. That processing is governed by
     <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
     The app only stores locally whether your purchase is active, to unlock premium features.</p>
 
-    <h2>4. Network use (Internet)</h2>
-    <p>Vuelve requests the Internet permission only to: (a) process purchases through Google Play, and
-    (b) download fonts through Google's font provider. The app <strong>does not send your personal or usage
+    <h2>6. Network use (Internet)</h2>
+    <p>Vuelve requests the Internet permission only to: (a) process and verify purchases through Google Play,
+    and (b) download fonts through Google's font provider. The app <strong>does not send your personal or usage
     data to any server</strong>.</p>
 
-    <h2>5. Advertising, analytics and tracking</h2>
+    <h2>7. Advertising, analytics and tracking</h2>
     <p>Vuelve contains <strong>no ads</strong>, uses <strong>no analytics services</strong>, includes
     <strong>no third-party trackers</strong>, and does <strong>not profile</strong> you.</p>
 
-    <h2>6. Children</h2>
-    <p>Vuelve is not directed at children under 13 and does not knowingly collect personal data from children.</p>
+    <h2>8. Security</h2>
+    <p>Information is stored in the app's private storage, protected by the Android sandbox, and is not
+    transmitted off the device. Because all logic runs locally, the risk of data exposure is minimal. If you
+    choose to export a backup or share a diagnostic report, protection of that file becomes dependent on the
+    destination you choose.</p>
 
-    <h2>7. Your rights and data deletion</h2>
-    <p>Because we do not collect or store your data off your device, there is no account or server-side data
-    to request or delete. You can erase all app information by uninstalling it, or via <em>System Settings
-    &gt; Apps &gt; Vuelve &gt; Storage &gt; Clear data</em>.</p>
+    <h2>9. Children</h2>
+    <p>Vuelve is not directed at children under 13 and does not knowingly collect personal data from children.
+    The app requests no identifying information from any user.</p>
 
-    <h2>8. Changes to this policy</h2>
+    <h2>10. Your rights</h2>
+    <p>If you reside in the European Union (GDPR), California (CCPA/CPRA) or any other jurisdiction with
+    equivalent legislation, you have the right to access, rectify, erase and port your data, and to object to
+    its processing. Because the data resides only on your device, you can exercise those rights directly and
+    immediately: view and edit it inside the app, export it as JSON (portability) and delete it as described
+    in section 4. For any question or complaint, write to
+    <a href="mailto:rivascorreocontacto@gmail.com">rivascorreocontacto@gmail.com</a>.</p>
+
+    <h2>11. Changes to this policy</h2>
     <p>We may update this Privacy Policy from time to time. We will post the updated version on this same
-    page with a new "last updated" date.</p>
+    page with a new "last updated" date. If the change is substantial, notice will also be given inside the
+    app.</p>
 
-    <h2>9. Contact</h2>
+    <h2>12. Contact</h2>
     <p>If you have any questions about this Privacy Policy, contact us at:
     <a href="mailto:rivascorreocontacto@gmail.com">rivascorreocontacto@gmail.com</a></p>
 
