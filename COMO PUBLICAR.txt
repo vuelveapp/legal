@@ -1,0 +1,51 @@
+===============================================================
+ VUELVE LEGAL  (privacidad y terminos)  ·  como publicar
+===============================================================
+
+ Son dos paginas HTML sueltas. Nada mas. No hay que compilar.
+ Se publican solas en GitHub Pages al hacer push.
+
+ GitHub:  github.com/vuelveapp/legal
+ En vivo: https://vuelveapp.github.io/legal/
+
+ index.html  = politica de privacidad (espanol e ingles juntos)
+ terms.html  = terminos
+
+
+---------------------------------------------------------------
+ PUBLICAR  (3 comandos)
+---------------------------------------------------------------
+
+ Abre PowerShell en F:\Dev\vuelve-legal
+
+ 1) Edita el .html que quieras con el editor que sea.
+
+ 2)    git add -A
+       git commit -m "lo que has cambiado"
+       git push
+
+ 3) Espera un minuto y recarga  vuelveapp.github.io/legal
+
+
+---------------------------------------------------------------
+ POR QUE ESTO IMPORTA MAS DE LO QUE PARECE
+---------------------------------------------------------------
+
+ Google Play EXIGE que la politica de privacidad este en una
+ direccion publica y que funcione. Si esta web se cae o el
+ enlace se rompe, Play puede rechazar o retirar la app.
+
+ Ya hubo un rechazo por esto una vez.
+
+ Correo de contacto publico: rivascorreocontacto@gmail.com
+
+
+---------------------------------------------------------------
+ CLAVES
+---------------------------------------------------------------
+
+ NINGUNA. Solo hace falta poder entrar en GitHub.
+
+ Ojo: este repositorio NO es de tu cuenta RoninZULU, es de la
+ organizacion "vuelveapp". Si pierdes el acceso a esa
+ organizacion, pierdes la web legal de la app.
