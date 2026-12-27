@@ -46,7 +46,7 @@
 
   <header class="top">
     <h1>Política de Privacidad de Vuelve</h1>
-    <div class="muted">Última actualización: 25 de diciembre de 2026 · Aplicación: <code>com.rivas.vuelve</code></div>
+    <div class="muted">Última actualización: 27 de diciembre de 2026 · Aplicación: <code>com.rivas.vuelve</code></div>
     <div class="lang-nav">Idioma: <strong>Español</strong> · <a href="#english">English</a> · <a href="./terms.html">Términos y Condiciones</a></div>
   </header>
 
@@ -65,13 +65,16 @@
       personales para nosotros y no los vendemos. Toda la información que gestiona la app (tus bloqueos,
       horarios, hábitos, estadísticas de uso y ajustes) se almacena <strong>en tu dispositivo</strong>. Solo si
       activas la sincronización con tu ordenador, un resumen de tu día y los bloqueos que elijas compartir viajan
-      a <strong>tu propio Google Drive</strong>, como explica el apartado 6. Ni el desarrollador ni terceros tienen acceso a ella.
+      a <strong>tu propio Google Drive</strong>, como explica el apartado 6; y solo si enciendes «Enseñar Vuelve en Discord»,
+      una tarjeta con tu Focus o una frase se ve en tu perfil de Discord, como explica el apartado 7. Salvo eso, ni el
+      desarrollador ni terceros tienen acceso a ella.
     </div>
 
     <h2>1. Información a la que accede la app (y por qué)</h2>
     <p>Para funcionar, Vuelve necesita ciertos permisos del sistema. Toda la información se procesa
     <strong>localmente y en tiempo real</strong>; no se almacena de forma permanente (salvo tu propia
-    configuración) ni se envía a ningún sitio, salvo lo que tú decidas sincronizar (apartado 6).</p>
+    configuración) ni se envía a ningún sitio, salvo lo que tú decidas sincronizar (apartado 6) o enseñar en Discord
+    (apartado 7).</p>
     <ul>
       <li><strong>Lista de aplicaciones instaladas:</strong> para que puedas elegir qué apps bloquear o
       silenciar. Solo se usa dentro de la app para mostrarte la lista.</li>
@@ -259,28 +262,51 @@
       de Datos de Usuario de los Servicios de API de Google</a>, incluidos los requisitos de Uso Limitado.</li>
     </ul>
 
-    <h2>7. Uso de la red (Internet)</h2>
+    <h2>7. Enseñar Vuelve en Discord (opcional)</h2>
+    <p>Viene apagado. Si lo enciendes, Vuelve le pasa una tarjeta a la aplicación de Discord de tu móvil, dentro
+    del propio móvil, y Discord la muestra en tu perfil a quien pueda ver tu actividad. Para hacerlo, Vuelve lleva
+    dentro el SDK de Discord. No hace falta iniciar sesión y Vuelve no recibe nada de tu cuenta de Discord.</p>
+    <ul>
+      <li><strong>Qué lleva la tarjeta:</strong> si estás en un Focus o en un descanso, cuánto dura y cuánto queda, o
+      que acabas de terminarlo; si no, una frase corta y cuánto lleva puesta. También el nombre y el icono de Vuelve y dos enlaces a
+      nuestra web.</li>
+      <li><strong>Qué no lleva nunca:</strong> el objetivo que escribes en el Focus, qué aplicaciones o webs usas o
+      bloqueas, tus estadísticas, tus hábitos ni tus datos de salud.</li>
+      <li><strong>Cómo decide cuándo ponerla:</strong> mira, en tu móvil, si Discord está en pantalla (con el Servicio
+      de Accesibilidad o el Acceso de Uso, si los has concedido), si la pantalla está encendida y si hay una llamada
+      de voz en curso, sin escucharla ni saber con quién. La frase se elige según si la pantalla está encendida y si
+      lo que tienes delante es una aplicación de ocio, cuyo nombre nunca se envía. Nada de esto se guarda.</li>
+      <li><strong>Mientras la tarjeta está puesta</strong>, apareces conectado en Discord.</li>
+      <li><strong>Discord</strong> trata lo que recibe según su
+      <a href="https://discord.com/privacy" target="_blank" rel="noopener">política de privacidad</a>, y tú decides quién
+      ve tu actividad en los ajustes de Discord.</li>
+      <li><strong>Cómo dejarlo:</strong> apágalo en los ajustes de Vuelve. La tarjeta se quita; Discord puede tardar
+      unos minutos en dejar de mostrarla.</li>
+    </ul>
+
+    <h2>8. Uso de la red (Internet)</h2>
     <p>Vuelve solicita permiso de Internet únicamente para: (a) procesar y verificar las compras a través de
     Google Play, (b) descargar tipografías a través del proveedor de fuentes de Google y (c) solo si la activas,
-    la sincronización con tu Google Drive (apartado 6). La app <strong>no envía tus datos personales ni de uso a
+    la sincronización con tu Google Drive (apartado 6). La tarjeta de Discord (apartado 7) se la pasa a la aplicación
+    de Discord, que es quien la envía. La app <strong>no envía tus datos personales ni de uso a
     ningún servidor nuestro</strong>.</p>
 
-    <h2>8. Publicidad, analítica y rastreo</h2>
+    <h2>9. Publicidad, analítica y rastreo</h2>
     <p>Vuelve <strong>no contiene anuncios</strong>, <strong>no utiliza servicios de analítica</strong>,
     <strong>no incluye rastreadores de terceros</strong> y <strong>no elabora perfiles</strong> sobre ti.</p>
 
-    <h2>9. Seguridad</h2>
+    <h2>10. Seguridad</h2>
     <p>La información se guarda en el almacenamiento privado de la aplicación, protegido por el aislamiento
     (<em>sandbox</em>) de Android, y no se transmite fuera del dispositivo salvo la sincronización que tú
-    actives, que viaja cifrada a tu propio Google Drive. Al ejecutarse toda la lógica en local, el riesgo de
+    actives, que viaja cifrada a tu propio Google Drive, y la tarjeta de Discord si la enciendes. Al ejecutarse toda la lógica en local, el riesgo de
     exposición de datos es mínimo. Si decides exportar una copia de seguridad o compartir
     un informe de diagnóstico, la protección de ese archivo pasa a depender del destino que tú elijas.</p>
 
-    <h2>10. Menores</h2>
+    <h2>11. Menores</h2>
     <p>Vuelve no está dirigida a menores de 13 años y no recopila conscientemente datos personales de
     menores. La aplicación no solicita datos identificativos a ningún usuario.</p>
 
-    <h2>11. Tus derechos</h2>
+    <h2>12. Tus derechos</h2>
     <p>Si resides en la Unión Europea (RGPD), en California (CCPA/CPRA) o en cualquier otra jurisdicción con
     normativa equivalente, tienes derecho a acceder a tus datos, rectificarlos, suprimirlos, portarlos y
     oponerte a su tratamiento. Como los datos residen únicamente en tu dispositivo, puedes ejercer esos
@@ -288,12 +314,12 @@
     formato JSON (portabilidad) y eliminarlos según el apartado 4. Para cualquier duda o reclamación,
     escríbenos a <a href="mailto:rivascorreocontacto@gmail.com">rivascorreocontacto@gmail.com</a>.</p>
 
-    <h2>12. Cambios en esta política</h2>
+    <h2>13. Cambios en esta política</h2>
     <p>Podemos actualizar esta Política de Privacidad ocasionalmente. Publicaremos la versión actualizada en
     esta misma página, indicando una nueva fecha de «última actualización». Si el cambio es sustancial, se
     avisará también dentro de la aplicación.</p>
 
-    <h2>13. Contacto</h2>
+    <h2>14. Contacto</h2>
     <p>Si tienes cualquier duda sobre esta Política de Privacidad, escríbenos a:
     <a href="mailto:rivascorreocontacto@gmail.com">rivascorreocontacto@gmail.com</a></p>
 
@@ -305,7 +331,7 @@
   <section id="english">
     <div class="lang-nav" style="margin-bottom:14px">Language: <a href="#espanol">Español</a> · <strong>English</strong> · <a href="./terms.html">Terms and Conditions</a></div>
     <h1>Vuelve Privacy Policy</h1>
-    <div class="muted">Last updated: 25 December 2026 · Application: <code>com.rivas.vuelve</code></div>
+    <div class="muted">Last updated: 27 December 2026 · Application: <code>com.rivas.vuelve</code></div>
 
     <p style="margin-top:20px">Vuelve ("the app", "we") is a digital wellbeing application that helps you
     block distracting apps and websites, create schedules and time limits, build habits and stay focused.
@@ -318,13 +344,16 @@
       personal data for ourselves and we do not sell it. All information the app handles (your blocks,
       schedules, habits, usage statistics and settings) is stored <strong>on your device</strong>. Only if you
       turn on sync with your computer do a summary of your day and the blocks you choose to share travel to
-      <strong>your own Google Drive</strong>, as explained in section 6. Neither the developer nor any third party has access to it.
+      <strong>your own Google Drive</strong>, as explained in section 6; and only if you turn on “Show Vuelve on Discord”
+      does a card with your Focus or a short phrase appear on your Discord profile, as explained in section 7. Other than
+      that, neither the developer nor any third party has access to it.
     </div>
 
     <h2>1. Information the app accesses (and why)</h2>
     <p>To work, Vuelve needs certain system permissions. All information is processed <strong>locally and in
     real time</strong>; it is not stored permanently (other than your own settings) and is never sent
-    anywhere, except the summary you choose to sync (section 6).</p>
+    anywhere, except the summary you choose to sync (section 6) or the card you choose to show on Discord
+    (section 7).</p>
     <ul>
       <li><strong>List of installed apps:</strong> so you can choose which apps to block or mute. Used only
       within the app to show you the list.</li>
@@ -499,28 +528,52 @@
       API Services User Data Policy</a>, including the Limited Use requirements.</li>
     </ul>
 
-    <h2>7. Network use (Internet)</h2>
+    <h2>7. Showing Vuelve on Discord (optional)</h2>
+    <p>This is off by default. If you turn it on, Vuelve hands a card to the Discord app on your phone, within the
+    phone itself, and Discord shows it on your profile to whoever can see your activity. To do this, Vuelve includes
+    Discord's SDK. You do not need to sign in, and Vuelve receives nothing from your Discord account.</p>
+    <ul>
+      <li><strong>What the card contains:</strong> whether you are in a Focus or on a break, how long it lasts and how
+      much is left, or that you have just finished one; otherwise, a short phrase and how long it has been showing. Also Vuelve's
+      name and icon, and two links to our website.</li>
+      <li><strong>What it never contains:</strong> the goal you write for a Focus, which apps or websites you use or
+      block, your statistics, your habits or your health data.</li>
+      <li><strong>How it decides when to show it:</strong> it checks, on your phone, whether Discord is on screen (through
+      the Accessibility Service or Usage Access, if you have granted them), whether the screen is on and whether a
+      voice call is in progress, without listening to it or knowing who is on it. The phrase is chosen based on whether the
+      screen is on and whether the app in front of you is an entertainment app, whose name is never sent. None of this
+      is stored.</li>
+      <li><strong>While the card is showing</strong>, you appear online on Discord.</li>
+      <li><strong>Discord</strong> handles what it receives under its own
+      <a href="https://discord.com/privacy" target="_blank" rel="noopener">privacy policy</a>, and you decide who sees
+      your activity in Discord's settings.</li>
+      <li><strong>How to stop it:</strong> turn it off in Vuelve's settings. The card is removed; Discord may take a few
+      minutes to stop showing it.</li>
+    </ul>
+
+    <h2>8. Network use (Internet)</h2>
     <p>Vuelve requests the Internet permission only to: (a) process and verify purchases through Google Play,
     (b) download fonts through Google's font provider, and (c) only if you turn it on, sync with your Google
-    Drive (section 6). The app <strong>does not send your personal or usage data to any server of
+    Drive (section 6). The Discord card (section 7) is handed to the Discord app, which is what sends it. The app
+    <strong>does not send your personal or usage data to any server of
     ours</strong>.</p>
 
-    <h2>8. Advertising, analytics and tracking</h2>
+    <h2>9. Advertising, analytics and tracking</h2>
     <p>Vuelve contains <strong>no ads</strong>, uses <strong>no analytics services</strong>, includes
     <strong>no third-party trackers</strong>, and does <strong>not profile</strong> you.</p>
 
-    <h2>9. Security</h2>
+    <h2>10. Security</h2>
     <p>Information is stored in the app's private storage, protected by the Android sandbox, and is not
     transmitted off the device except for the sync you turn on, which travels encrypted to your own Google
-    Drive. Because all logic runs locally, the risk of data exposure is minimal. If you
+    Drive, and the Discord card if you turn it on. Because all logic runs locally, the risk of data exposure is minimal. If you
     choose to export a backup or share a diagnostic report, protection of that file becomes dependent on the
     destination you choose.</p>
 
-    <h2>10. Children</h2>
+    <h2>11. Children</h2>
     <p>Vuelve is not directed at children under 13 and does not knowingly collect personal data from children.
     The app requests no identifying information from any user.</p>
 
-    <h2>11. Your rights</h2>
+    <h2>12. Your rights</h2>
     <p>If you reside in the European Union (GDPR), California (CCPA/CPRA) or any other jurisdiction with
     equivalent legislation, you have the right to access, rectify, erase and port your data, and to object to
     its processing. Because the data resides only on your device, you can exercise those rights directly and
@@ -528,12 +581,12 @@
     in section 4. For any question or complaint, write to
     <a href="mailto:rivascorreocontacto@gmail.com">rivascorreocontacto@gmail.com</a>.</p>
 
-    <h2>12. Changes to this policy</h2>
+    <h2>13. Changes to this policy</h2>
     <p>We may update this Privacy Policy from time to time. We will post the updated version on this same
     page with a new "last updated" date. If the change is substantial, notice will also be given inside the
     app.</p>
 
-    <h2>13. Contact</h2>
+    <h2>14. Contact</h2>
     <p>If you have any questions about this Privacy Policy, contact us at:
     <a href="mailto:rivascorreocontacto@gmail.com">rivascorreocontacto@gmail.com</a></p>
 
