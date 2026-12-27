@@ -263,26 +263,16 @@
     </ul>
 
     <h2>7. Enseñar Vuelve en Discord (opcional)</h2>
-    <p>Viene apagado. Si lo enciendes, Discord muestra una tarjeta de Vuelve en tu perfil a quien pueda ver tu
-    actividad. Para hacerlo, Vuelve lleva dentro el SDK de Discord. Cómo llega la tarjeta depende del dispositivo:</p>
-    <ul>
-      <li><strong>En Android:</strong> Vuelve se la pasa a la aplicación de Discord de tu móvil, dentro del propio móvil.
-      No hace falta iniciar sesión y Vuelve no recibe nada de tu cuenta de Discord.</li>
-      <li><strong>En iPhone y iPad:</strong> tienes que entrar con tu cuenta de Discord, y Vuelve envía la tarjeta
-      directamente a Discord mientras la app está abierta. La contraseña la escribes en Discord y Vuelve no la ve. Discord nos
-      da una llave de acceso que se guarda solo en el Llavero de tu dispositivo y no llega a ningún servidor nuestro.
-      La pantalla de Discord enumera más permisos de los que Vuelve usa, como tu perfil o tu lista de amigos, porque
-      los concede en bloque: Vuelve solo pone y quita la tarjeta. No consulta, guarda ni cambia tu lista de amigos,
-      y no puede leer tus mensajes. El SDK de Discord incluye funciones de voz que Vuelve no utiliza: no usa el micrófono.</li>
-    </ul>
+    <p>Viene apagado. Si lo enciendes, Vuelve le pasa una tarjeta a la aplicación de Discord de tu móvil, dentro
+    del propio móvil, y Discord la muestra en tu perfil a quien pueda ver tu actividad. Para hacerlo, Vuelve lleva
+    dentro el SDK de Discord. No hace falta iniciar sesión y Vuelve no recibe nada de tu cuenta de Discord.</p>
     <ul>
       <li><strong>Qué lleva la tarjeta:</strong> si estás en un Focus o en un descanso, cuánto dura y cuánto queda, o
-      que acabas de terminarlo; si no, y solo en Android, una frase corta y cuánto lleva puesta. También el nombre y el icono de Vuelve y dos enlaces a
+      que acabas de terminarlo; si no, una frase corta y cuánto lleva puesta. También el nombre y el icono de Vuelve y dos enlaces a
       nuestra web.</li>
       <li><strong>Qué no lleva nunca:</strong> el objetivo que escribes en el Focus, qué aplicaciones o webs usas o
       bloqueas, tus estadísticas, tus hábitos ni tus datos de salud.</li>
-      <li><strong>Cómo decide cuándo ponerla:</strong> en iPhone y iPad, solo durante un Focus o su descanso, y unos
-      minutos al terminar. En Android mira, en tu móvil, si Discord está en pantalla (con el Servicio
+      <li><strong>Cómo decide cuándo ponerla:</strong> mira, en tu móvil, si Discord está en pantalla (con el Servicio
       de Accesibilidad o el Acceso de Uso, si los has concedido), si la pantalla está encendida y si hay una llamada
       de voz en curso, sin escucharla ni saber con quién. La frase se elige según si la pantalla está encendida y si
       lo que tienes delante es una aplicación de ocio, cuyo nombre nunca se envía. Nada de esto se guarda.</li>
@@ -291,15 +281,14 @@
       <a href="https://discord.com/privacy" target="_blank" rel="noopener">política de privacidad</a>, y tú decides quién
       ve tu actividad en los ajustes de Discord.</li>
       <li><strong>Cómo dejarlo:</strong> apágalo en los ajustes de Vuelve. La tarjeta se quita; Discord puede tardar
-      unos minutos en dejar de mostrarla. En iPhone y iPad, «Desconectar Discord» borra la llave del dispositivo y le pide a
-      Discord que la anule; también puedes quitar Vuelve desde Discord, en las aplicaciones autorizadas.</li>
+      unos minutos en dejar de mostrarla.</li>
     </ul>
 
     <h2>8. Uso de la red (Internet)</h2>
     <p>Vuelve solicita permiso de Internet únicamente para: (a) procesar y verificar las compras a través de
     Google Play, (b) descargar tipografías a través del proveedor de fuentes de Google y (c) solo si la activas,
-    la sincronización con tu Google Drive (apartado 6). La tarjeta de Discord (apartado 7), si la enciendes, en Android se
-    la pasa a la aplicación de Discord, que es quien la envía, y en iPhone y iPad se envía directamente a Discord. La app <strong>no envía tus datos personales ni de uso a
+    la sincronización con tu Google Drive (apartado 6). La tarjeta de Discord (apartado 7) se la pasa a la aplicación
+    de Discord, que es quien la envía. La app <strong>no envía tus datos personales ni de uso a
     ningún servidor nuestro</strong>.</p>
 
     <h2>9. Publicidad, analítica y rastreo</h2>
@@ -540,26 +529,16 @@
     </ul>
 
     <h2>7. Showing Vuelve on Discord (optional)</h2>
-    <p>This is off by default. If you turn it on, Discord shows a Vuelve card on your profile to whoever can see your
-    activity. To do this, Vuelve includes Discord's SDK. How the card gets there depends on your device:</p>
-    <ul>
-      <li><strong>On Android:</strong> Vuelve hands it to the Discord app on your phone, within the phone itself. You do
-      not need to sign in, and Vuelve receives nothing from your Discord account.</li>
-      <li><strong>On iPhone and iPad:</strong> you need to sign in with your Discord account, and Vuelve sends the card
-      directly to Discord while the app is open. You type your password in Discord and Vuelve never sees it. Discord gives us an
-      access key that is stored only in your device's Keychain and never reaches any server of ours. Discord's screen
-      lists more permissions than Vuelve uses, such as your profile or your friends list, because it grants them as a
-      bundle: Vuelve only sets and removes the card. It does not look up, store or change your friends list, and it
-      cannot read your messages. Discord's SDK includes voice features that Vuelve does not use: it does not use the microphone.</li>
-    </ul>
+    <p>This is off by default. If you turn it on, Vuelve hands a card to the Discord app on your phone, within the
+    phone itself, and Discord shows it on your profile to whoever can see your activity. To do this, Vuelve includes
+    Discord's SDK. You do not need to sign in, and Vuelve receives nothing from your Discord account.</p>
     <ul>
       <li><strong>What the card contains:</strong> whether you are in a Focus or on a break, how long it lasts and how
-      much is left, or that you have just finished one; otherwise, and only on Android, a short phrase and how long it has been showing. Also Vuelve's
+      much is left, or that you have just finished one; otherwise, a short phrase and how long it has been showing. Also Vuelve's
       name and icon, and two links to our website.</li>
       <li><strong>What it never contains:</strong> the goal you write for a Focus, which apps or websites you use or
       block, your statistics, your habits or your health data.</li>
-      <li><strong>How it decides when to show it:</strong> on iPhone and iPad, only during a Focus or its break, and for
-      a few minutes after it ends. On Android it checks, on your phone, whether Discord is on screen (through
+      <li><strong>How it decides when to show it:</strong> it checks, on your phone, whether Discord is on screen (through
       the Accessibility Service or Usage Access, if you have granted them), whether the screen is on and whether a
       voice call is in progress, without listening to it or knowing who is on it. The phrase is chosen based on whether the
       screen is on and whether the app in front of you is an entertainment app, whose name is never sent. None of this
@@ -569,15 +548,13 @@
       <a href="https://discord.com/privacy" target="_blank" rel="noopener">privacy policy</a>, and you decide who sees
       your activity in Discord's settings.</li>
       <li><strong>How to stop it:</strong> turn it off in Vuelve's settings. The card is removed; Discord may take a few
-      minutes to stop showing it. On iPhone and iPad, “Disconnect Discord” deletes the key from the device and asks Discord to
-      revoke it; you can also remove Vuelve from Discord, under authorized apps.</li>
+      minutes to stop showing it.</li>
     </ul>
 
     <h2>8. Network use (Internet)</h2>
     <p>Vuelve requests the Internet permission only to: (a) process and verify purchases through Google Play,
     (b) download fonts through Google's font provider, and (c) only if you turn it on, sync with your Google
-    Drive (section 6). The Discord card (section 7), if you turn it on, is handed to the Discord app on Android, which is
-    what sends it, and is sent directly to Discord on iPhone and iPad. The app
+    Drive (section 6). The Discord card (section 7) is handed to the Discord app, which is what sends it. The app
     <strong>does not send your personal or usage data to any server of
     ours</strong>.</p>
 
