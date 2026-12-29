@@ -46,7 +46,7 @@
 
   <header class="top">
     <h1>Política de Privacidad de Vuelve</h1>
-    <div class="muted">Última actualización: 27 de diciembre de 2026 · Aplicación: <code>com.rivas.vuelve</code></div>
+    <div class="muted">Última actualización: 29 de diciembre de 2026 · Aplicación: <code>com.rivas.vuelve</code></div>
     <div class="lang-nav">Idioma: <strong>Español</strong> · <a href="#english">English</a> · <a href="./terms.html">Términos y Condiciones</a></div>
   </header>
 
@@ -61,20 +61,21 @@
 
     <div class="callout">
       <strong>Principio fundamental: lo tuyo se queda contigo.</strong><br>
-      Vuelve <strong>no tiene servidores que vean tus datos</strong>. No creamos cuentas, no recopilamos datos
+      Vuelve <strong>no tiene servidores que vean lo que haces con el móvil</strong>. No creamos cuentas, no recopilamos datos
       personales para nosotros y no los vendemos. Toda la información que gestiona la app (tus bloqueos,
       horarios, hábitos, estadísticas de uso y ajustes) se almacena <strong>en tu dispositivo</strong>. Solo si
       activas la sincronización con tu ordenador, un resumen de tu día y los bloqueos que elijas compartir viajan
       a <strong>tu propio Google Drive</strong>, como explica el apartado 6; y solo si enciendes «Enseñar Vuelve en Discord»,
-      una tarjeta con tu Focus o una frase se ve en tu perfil de Discord, como explica el apartado 7. Salvo eso, ni el
-      desarrollador ni terceros tienen acceso a ella.
+      una tarjeta con tu Focus o una frase se ve en tu perfil de Discord, como explica el apartado 7. Si haces un
+      <strong>pomodoro con más gente</strong>, quien tenga el enlace ve el nombre y el color que tú elijas, como explica
+      el apartado 8. Salvo eso, ni el desarrollador ni terceros tienen acceso a ella.
     </div>
 
     <h2>1. Información a la que accede la app (y por qué)</h2>
     <p>Para funcionar, Vuelve necesita ciertos permisos del sistema. Toda la información se procesa
     <strong>localmente y en tiempo real</strong>; no se almacena de forma permanente (salvo tu propia
-    configuración) ni se envía a ningún sitio, salvo lo que tú decidas sincronizar (apartado 6) o enseñar en Discord
-    (apartado 7).</p>
+    configuración) ni se envía a ningún sitio, salvo lo que tú decidas sincronizar (apartado 6), enseñar en Discord
+    (apartado 7) o enseñar en un pomodoro con más gente (apartado 8).</p>
     <ul>
       <li><strong>Lista de aplicaciones instaladas:</strong> para que puedas elegir qué apps bloquear o
       silenciar. Solo se usa dentro de la app para mostrarte la lista.</li>
@@ -137,9 +138,9 @@
     <p>Tus datos se guardan localmente mediante las bases de datos del propio dispositivo (Room y
     DataStore de Android), en el almacenamiento privado de la aplicación, al que solo puede acceder Vuelve.</p>
     <ul>
-      <li><strong>No conservamos tus datos en servidores propios.</strong> No hay cuentas de usuario. La única
-      copia fuera del dispositivo es la de la sincronización, si la activas, en tu propio Google Drive
-      (apartado 6).</li>
+      <li><strong>No conservamos tus datos en servidores propios.</strong> No hay cuentas de usuario. Fuera
+      del dispositivo solo está la copia de la sincronización, si la activas, en tu propio Google Drive
+      (apartado 6), y, durante unos días, lo que enseñes en un pomodoro con más gente (apartado 8).</li>
       <li><strong>Lo que se procesa en tiempo real no se almacena:</strong> la app en primer plano, las
       notificaciones entrantes y las lecturas de Health Connect se evalúan en memoria y se descartan de
       inmediato. En el caso de la actividad física, lo único que persiste es el resultado del día (apartado 2).</li>
@@ -284,42 +285,67 @@
       unos minutos en dejar de mostrarla.</li>
     </ul>
 
-    <h2>8. Uso de la red (Internet)</h2>
+    <h2>8. Pomodoro con más gente: la mesa (opcional)</h2>
+    <p>Solo ocurre si abres una mesa o si abres el enlace de una: varias personas hacen el mismo pomodoro a la vez, cada
+    una en su aparato. No pide cuenta ni correo.</p>
+    <ul>
+      <li><strong>Qué se guarda de ti:</strong> un nombre que eliges de una lista (un nombre de pila o un apodo, como
+      «Río»; de fábrica, un apodo al azar), una inicial solo si la pones, un color y tu modo de bloqueo, como un candado
+      pequeño que puedes ocultar en «Enseñar mi modo». No se puede escribir un texto libre.</li>
+      <li><strong>Qué se guarda de la mesa:</strong> a qué hora empieza, cuánto duran el foco y el descanso, cuántas
+      rondas hay y, si quien la abre lo elige, un tema de una lista (por ejemplo, «Exámenes»).</li>
+      <li><strong>Quién lo ve:</strong> cualquiera que tenga el enlace de esa mesa. Las mesas no salen en ninguna lista
+      ni en ningún buscador.</li>
+      <li><strong>Qué no sale nunca:</strong> lo que escribes en «¿A qué vas?», qué aplicaciones o webs usas o bloqueas,
+      tus estadísticas, tus hábitos, tus datos de salud ni ningún identificador de tu móvil. Tampoco se avisa a nadie de
+      cuándo te levantas.</li>
+      <li><strong>Dónde y cuánto tiempo:</strong> en una base de datos de Firebase, un servicio de Google, en Bélgica.
+      Dos días después de la mesa ya no la puede leer nadie, ni con el enlace, y poco después se borra. La página que se
+      abre con el enlace la sirve también Firebase. Como en cualquier conexión, Google ve tu dirección IP:
+      <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">según explica</a>, la guarda
+      unos días en la base de datos y unos meses en la página. Nosotros no la usamos.</li>
+      <li><strong>Borrar lo tuyo antes:</strong> como la mesa no sabe quién eres, no podemos buscarte por tu nombre.
+      Escríbenos con el enlace de la mesa y la borramos entera.</li>
+    </ul>
+
+    <h2>9. Uso de la red (Internet)</h2>
     <p>Vuelve solicita permiso de Internet únicamente para: (a) procesar y verificar las compras a través de
-    Google Play, (b) descargar tipografías a través del proveedor de fuentes de Google y (c) solo si la activas,
-    la sincronización con tu Google Drive (apartado 6). La tarjeta de Discord (apartado 7) se la pasa a la aplicación
-    de Discord, que es quien la envía. La app <strong>no envía tus datos personales ni de uso a
+    Google Play, (b) descargar tipografías a través del proveedor de fuentes de Google, (c) solo si la activas,
+    la sincronización con tu Google Drive (apartado 6), y (d) solo si abres una mesa o el enlace de una, el pomodoro con
+    más gente (apartado 8). La tarjeta de Discord (apartado 7) se la pasa a la aplicación
+    de Discord, que es quien la envía. La app <strong>no envía tus datos de uso a
     ningún servidor nuestro</strong>.</p>
 
-    <h2>9. Publicidad, analítica y rastreo</h2>
+    <h2>10. Publicidad, analítica y rastreo</h2>
     <p>Vuelve <strong>no contiene anuncios</strong>, <strong>no utiliza servicios de analítica</strong>,
     <strong>no incluye rastreadores de terceros</strong> y <strong>no elabora perfiles</strong> sobre ti.</p>
 
-    <h2>10. Seguridad</h2>
+    <h2>11. Seguridad</h2>
     <p>La información se guarda en el almacenamiento privado de la aplicación, protegido por el aislamiento
     (<em>sandbox</em>) de Android, y no se transmite fuera del dispositivo salvo la sincronización que tú
-    actives, que viaja cifrada a tu propio Google Drive, y la tarjeta de Discord si la enciendes. Al ejecutarse toda la lógica en local, el riesgo de
+    actives, que viaja cifrada a tu propio Google Drive, la tarjeta de Discord si la enciendes y lo que enseñes en un
+    pomodoro con más gente, que viaja cifrado. Al ejecutarse toda la lógica en local, el riesgo de
     exposición de datos es mínimo. Si decides exportar una copia de seguridad o compartir
     un informe de diagnóstico, la protección de ese archivo pasa a depender del destino que tú elijas.</p>
 
-    <h2>11. Menores</h2>
+    <h2>12. Menores</h2>
     <p>Vuelve no está dirigida a menores de 13 años y no recopila conscientemente datos personales de
     menores. La aplicación no solicita datos identificativos a ningún usuario.</p>
 
-    <h2>12. Tus derechos</h2>
+    <h2>13. Tus derechos</h2>
     <p>Si resides en la Unión Europea (RGPD), en California (CCPA/CPRA) o en cualquier otra jurisdicción con
     normativa equivalente, tienes derecho a acceder a tus datos, rectificarlos, suprimirlos, portarlos y
-    oponerte a su tratamiento. Como los datos residen únicamente en tu dispositivo, puedes ejercer esos
+    oponerte a su tratamiento. Como tus datos residen en tu dispositivo, puedes ejercer esos
     derechos de forma directa e inmediata: consultarlos y modificarlos dentro de la app, exportarlos en
     formato JSON (portabilidad) y eliminarlos según el apartado 4. Para cualquier duda o reclamación,
     escríbenos a <a href="mailto:rivascorreocontacto@gmail.com">rivascorreocontacto@gmail.com</a>.</p>
 
-    <h2>13. Cambios en esta política</h2>
+    <h2>14. Cambios en esta política</h2>
     <p>Podemos actualizar esta Política de Privacidad ocasionalmente. Publicaremos la versión actualizada en
     esta misma página, indicando una nueva fecha de «última actualización». Si el cambio es sustancial, se
     avisará también dentro de la aplicación.</p>
 
-    <h2>14. Contacto</h2>
+    <h2>15. Contacto</h2>
     <p>Si tienes cualquier duda sobre esta Política de Privacidad, escríbenos a:
     <a href="mailto:rivascorreocontacto@gmail.com">rivascorreocontacto@gmail.com</a></p>
 
@@ -331,7 +357,7 @@
   <section id="english">
     <div class="lang-nav" style="margin-bottom:14px">Language: <a href="#espanol">Español</a> · <strong>English</strong> · <a href="./terms.html">Terms and Conditions</a></div>
     <h1>Vuelve Privacy Policy</h1>
-    <div class="muted">Last updated: 27 December 2026 · Application: <code>com.rivas.vuelve</code></div>
+    <div class="muted">Last updated: 29 December 2026 · Application: <code>com.rivas.vuelve</code></div>
 
     <p style="margin-top:20px">Vuelve ("the app", "we") is a digital wellbeing application that helps you
     block distracting apps and websites, create schedules and time limits, build habits and stay focused.
@@ -340,20 +366,21 @@
 
     <div class="callout">
       <strong>Core principle: what's yours stays with you.</strong><br>
-      Vuelve <strong>has no servers that see your data</strong>. We do not create accounts, we do not collect
+      Vuelve <strong>has no servers that see what you do on your phone</strong>. We do not create accounts, we do not collect
       personal data for ourselves and we do not sell it. All information the app handles (your blocks,
       schedules, habits, usage statistics and settings) is stored <strong>on your device</strong>. Only if you
       turn on sync with your computer do a summary of your day and the blocks you choose to share travel to
       <strong>your own Google Drive</strong>, as explained in section 6; and only if you turn on “Show Vuelve on Discord”
-      does a card with your Focus or a short phrase appear on your Discord profile, as explained in section 7. Other than
-      that, neither the developer nor any third party has access to it.
+      does a card with your Focus or a short phrase appear on your Discord profile, as explained in section 7. If you do a
+      <strong>pomodoro with other people</strong>, whoever has the link sees the name and colour you pick, as explained in
+      section 8. Other than that, neither the developer nor any third party has access to it.
     </div>
 
     <h2>1. Information the app accesses (and why)</h2>
     <p>To work, Vuelve needs certain system permissions. All information is processed <strong>locally and in
     real time</strong>; it is not stored permanently (other than your own settings) and is never sent
-    anywhere, except the summary you choose to sync (section 6) or the card you choose to show on Discord
-    (section 7).</p>
+    anywhere, except the summary you choose to sync (section 6), the card you choose to show on Discord
+    (section 7) or what you choose to show in a pomodoro with other people (section 8).</p>
     <ul>
       <li><strong>List of installed apps:</strong> so you can choose which apps to block or mute. Used only
       within the app to show you the list.</li>
@@ -413,7 +440,8 @@
     app's private storage, which only Vuelve can access.</p>
     <ul>
       <li><strong>We keep none of your data on our own servers.</strong> There are no user accounts. The only
-      copy off the device is the sync one, if you turn it on, in your own Google Drive (section 6).</li>
+      things off the device are the sync copy, if you turn it on, in your own Google Drive (section 6), and, for a few
+      days, what you show in a pomodoro with other people (section 8).</li>
       <li><strong>What is processed in real time is not stored:</strong> the foreground app, incoming
       notifications and Health Connect readings are evaluated in memory and discarded immediately. For
       fitness data, the only thing that persists is the daily result (section 2).</li>
@@ -551,42 +579,66 @@
       minutes to stop showing it.</li>
     </ul>
 
-    <h2>8. Network use (Internet)</h2>
+    <h2>8. Pomodoro with other people: the table (optional)</h2>
+    <p>This only happens if you open a table or open the link to one: several people do the same pomodoro at the same
+    time, each on their own device. It asks for no account and no email.</p>
+    <ul>
+      <li><strong>What is stored about you:</strong> a name you pick from a list (a first name or a nickname, such as
+      “River”; a random nickname by default), an initial only if you add one, a colour, and your blocking mode, shown as a
+      small padlock you can hide under “Show my mode”. Free text is not possible.</li>
+      <li><strong>What is stored about the table:</strong> when it starts, how long focus and breaks last, how many rounds
+      there are and, if whoever opens it picks one, a topic from a list (for example, “Exams”).</li>
+      <li><strong>Who sees it:</strong> anyone who has the link to that table. Tables do not appear in any list or search
+      engine.</li>
+      <li><strong>What never leaves:</strong> what you write under “What are you working on?”, which apps or websites you
+      use or block, your statistics, your habits, your health data, or any identifier of your phone. Nobody is told when
+      you get up, either.</li>
+      <li><strong>Where and for how long:</strong> in a database on Firebase, a Google service, in Belgium. Two days after
+      the table nobody can read it any more, not even with the link, and it is deleted shortly afterwards. The page that
+      opens with the link is also served by Firebase. As with any connection, Google sees your IP address:
+      <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">as it explains</a>, it keeps it
+      for a few days in the database and a few months for the page. We do not use it.</li>
+      <li><strong>Deleting yours sooner:</strong> because the table does not know who you are, we cannot look you up by
+      name. Write to us with the link to the table and we will delete it entirely.</li>
+    </ul>
+
+    <h2>9. Network use (Internet)</h2>
     <p>Vuelve requests the Internet permission only to: (a) process and verify purchases through Google Play,
-    (b) download fonts through Google's font provider, and (c) only if you turn it on, sync with your Google
-    Drive (section 6). The Discord card (section 7) is handed to the Discord app, which is what sends it. The app
-    <strong>does not send your personal or usage data to any server of
+    (b) download fonts through Google's font provider, (c) only if you turn it on, sync with your Google
+    Drive (section 6), and (d) only if you open a table or the link to one, the pomodoro with other people (section 8).
+    The Discord card (section 7) is handed to the Discord app, which is what sends it. The app
+    <strong>does not send your usage data to any server of
     ours</strong>.</p>
 
-    <h2>9. Advertising, analytics and tracking</h2>
+    <h2>10. Advertising, analytics and tracking</h2>
     <p>Vuelve contains <strong>no ads</strong>, uses <strong>no analytics services</strong>, includes
     <strong>no third-party trackers</strong>, and does <strong>not profile</strong> you.</p>
 
-    <h2>10. Security</h2>
+    <h2>11. Security</h2>
     <p>Information is stored in the app's private storage, protected by the Android sandbox, and is not
     transmitted off the device except for the sync you turn on, which travels encrypted to your own Google
-    Drive, and the Discord card if you turn it on. Because all logic runs locally, the risk of data exposure is minimal. If you
+    Drive, the Discord card if you turn it on, and what you show in a pomodoro with other people, which travels encrypted. Because all logic runs locally, the risk of data exposure is minimal. If you
     choose to export a backup or share a diagnostic report, protection of that file becomes dependent on the
     destination you choose.</p>
 
-    <h2>11. Children</h2>
+    <h2>12. Children</h2>
     <p>Vuelve is not directed at children under 13 and does not knowingly collect personal data from children.
     The app requests no identifying information from any user.</p>
 
-    <h2>12. Your rights</h2>
+    <h2>13. Your rights</h2>
     <p>If you reside in the European Union (GDPR), California (CCPA/CPRA) or any other jurisdiction with
     equivalent legislation, you have the right to access, rectify, erase and port your data, and to object to
-    its processing. Because the data resides only on your device, you can exercise those rights directly and
+    its processing. Because your data resides on your device, you can exercise those rights directly and
     immediately: view and edit it inside the app, export it as JSON (portability) and delete it as described
     in section 4. For any question or complaint, write to
     <a href="mailto:rivascorreocontacto@gmail.com">rivascorreocontacto@gmail.com</a>.</p>
 
-    <h2>13. Changes to this policy</h2>
+    <h2>14. Changes to this policy</h2>
     <p>We may update this Privacy Policy from time to time. We will post the updated version on this same
     page with a new "last updated" date. If the change is substantial, notice will also be given inside the
     app.</p>
 
-    <h2>14. Contact</h2>
+    <h2>15. Contact</h2>
     <p>If you have any questions about this Privacy Policy, contact us at:
     <a href="mailto:rivascorreocontacto@gmail.com">rivascorreocontacto@gmail.com</a></p>
 
